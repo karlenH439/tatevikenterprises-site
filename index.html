@@ -1,0 +1,439 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Tatevik Enterprises — Car Rentals in Van Nuys, CA</title>
+  <meta name="description" content="Car rentals in Van Nuys, CA. Rent by the day or the week, no deposit, pickup or delivery. Open every day, 9 AM to 8 PM. Text (747) 588-2587.">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <link rel="canonical" href="https://tatevikenterprises.com/">
+  <meta name="theme-color" content="#f5f4ef">
+  <meta name="geo.region" content="US-CA">
+  <meta name="geo.placename" content="Van Nuys, Los Angeles">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Tatevik Enterprises">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:url" content="https://tatevikenterprises.com/">
+  <meta property="og:title" content="Tatevik Enterprises — Car Rentals in Van Nuys, CA">
+  <meta property="og:description" content="Rent a car by the day or the week in Van Nuys. No deposit, pickup or delivery. Open every day, 9 AM to 8 PM.">
+  <meta property="og:image" content="https://tatevikenterprises.com/share.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Tatevik Enterprises — car rentals in Van Nuys, CA">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Tatevik Enterprises — Car Rentals in Van Nuys, CA">
+  <meta name="twitter:description" content="Rent a car by the day or the week in Van Nuys. No deposit, pickup or delivery.">
+  <meta name="twitter:image" content="https://tatevikenterprises.com/share.png">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "AutoRental",
+    "@id": "https://tatevikenterprises.com/#business",
+    "name": "Tatevik Enterprises",
+    "description": "Car rentals in Van Nuys, CA, by the day or by the week. No deposit. Pickup or delivery.",
+    "url": "https://tatevikenterprises.com/",
+    "image": "https://tatevikenterprises.com/share.png",
+    "telephone": "+1-747-588-2587",
+    "email": "auto@tatevikenterprises.com",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "7317 Ranchito Ave",
+      "addressLocality": "Van Nuys",
+      "addressRegion": "CA",
+      "postalCode": "91405",
+      "addressCountry": "US"
+    },
+    "areaServed": { "@type": "City", "name": "Van Nuys" },
+    "openingHoursSpecification": [{
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"],
+      "opens": "09:00",
+      "closes": "20:00"
+    }],
+    "paymentAccepted": "Credit card, Debit card",
+    "contactPoint": {
+      "@type": "ContactPoint",
+      "telephone": "+1-747-588-2587",
+      "contactType": "reservations",
+      "availableLanguage": "English"
+    }
+  }
+  </script>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230f1012'/%3E%3Cpath d='M16 20h32v7H35.5v23h-7V27H16z' fill='%23f5f4ef'/%3E%3Ccircle cx='48' cy='46' r='4' fill='%23ff4d17'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,100..900&family=Instrument+Serif:ital@0;1&display=swap">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip" href="#main">Skip to Content</a>
+
+  <header class="header">
+    <div class="wrap header__row">
+      <a class="wordmark" href="#main" aria-label="Tatevik Enterprises, back to top">
+        <!-- No logo supplied yet: this type-set wordmark stands in for [Your logo] -->
+        <span class="wordmark__main" translate="no">Tatevik</span>
+        <span class="wordmark__sub" translate="no">Enterprises</span>
+      </a>
+      <nav class="nav" aria-label="Main">
+        <a href="#cars">Cars</a>
+        <a href="#how">How It Works</a>
+        <a href="#terms">Rental Terms</a>
+        <a href="#visit">Visit</a>
+      </nav>
+      <a class="btn btn--primary btn--sm" href="sms:+17475882587">Text Us</a>
+    </div>
+  </header>
+
+  <main id="main" tabindex="-1">
+
+    <!-- HERO: one continuous scene. The car glides in and parks; scrolling drives it away. -->
+    <section class="drive" id="drive" aria-labelledby="hero-title">
+      <div class="drive__stage">
+        <div class="scene" aria-hidden="true">
+          <div class="scene__cam" id="scene-cam">
+            <div class="scene__sky"></div>
+            <div class="scene__city"></div>
+            <p class="scene__word" id="scene-word">VAN NUYS</p>
+            <div class="scene__road">
+              <span class="scene__curb"></span>
+              <span class="scene__lane"></span>
+            </div>
+            <div class="rig" id="rig">
+              <span class="rig__beam" id="rig-beam"></span>
+              <span class="rig__trail" id="rig-trail"></span>
+              <span class="rig__trail rig__trail--thin" id="rig-trail-2"></span>
+              <div class="rig__car" data-car></div>
+            </div>
+          </div>
+          <span class="scene__vignette"></span>
+        </div>
+
+        <div class="wrap drive__copy" id="hero-copy">
+          <div class="drive__head" data-enter>
+            <p class="eyebrow eyebrow--light"><span class="eyebrow__dot" aria-hidden="true"></span>Car rentals · Van Nuys, CA</p>
+            <h1 id="hero-title">Rent a car in Van&nbsp;Nuys, <em>by the day or the week.</em></h1>
+          </div>
+          <div class="drive__side" data-enter style="--d:140ms">
+            <p class="lede">Text us your dates and the kind of car you need, and we’ll tell you what’s available. No deposit. Open every day, 9&nbsp;AM to 8&nbsp;PM.</p>
+            <div class="actions">
+              <a class="btn btn--light" href="sms:+17475882587">Text Us for a Car</a>
+              <a class="btn btn--ghost-light" href="tel:+17475882587">Call (747)&nbsp;588‑2587</a>
+            </div>
+          </div>
+        </div>
+
+        <p class="drive__beat" id="hero-beat" aria-hidden="true">Any car. <em>Just ask.</em></p>
+      </div>
+    </section>
+
+    <div class="wrap factsbar">
+      <ul class="facts" aria-label="Rental at a glance">
+        <li><span class="facts__k">Deposit</span><span class="facts__v">None</span></li>
+        <li><span class="facts__k">Minimum age</span><span class="facts__v">21</span></li>
+        <li><span class="facts__k">Rates</span><span class="facts__v">Daily or weekly</span></li>
+        <li><span class="facts__k">Getting the car</span><span class="facts__v">Pickup or delivery</span></li>
+        <li><span class="facts__k">Open</span><span class="facts__v">7 days, 9–8</span></li>
+      </ul>
+    </div>
+
+    <!-- CARS -->
+    <section class="section" id="cars" aria-labelledby="cars-title">
+      <div class="wrap split">
+        <div class="split__text">
+          <p class="kicker">01 — The cars</p>
+          <h2 id="cars-title">Any car you need. <em>Just ask.</em></h2>
+          <p class="body-lg">There’s no fixed list to scroll through. Tell us what you’re after and we’ll check what’s free for your dates.</p>
+          <ul class="asklist" aria-label="What to include in your text">
+            <li><span>01</span>Your pickup and return dates</li>
+            <li><span>02</span>The kind of car — size, seats, anything specific</li>
+            <li><span>03</span>Pickup at our lot, or delivery to you</li>
+          </ul>
+          <a class="btn btn--primary" href="sms:+17475882587">Ask About Availability</a>
+        </div>
+        <div class="showroom" aria-hidden="true">
+          <span class="showroom__spot"></span>
+          <span class="showroom__floor"></span>
+          <div class="showroom__car" data-car></div>
+          <div class="showroom__car showroom__car--reflect" data-car></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- HOW IT WORKS -->
+    <section class="section section--surface" id="how" aria-labelledby="how-title">
+      <div class="wrap">
+        <div class="head-row">
+          <p class="kicker">02 — How it works</p>
+          <h2 id="how-title">Three steps from a text <em>to the keys.</em></h2>
+        </div>
+        <ol class="steps">
+          <li class="step">
+            <span class="step__n">01</span>
+            <h3>Text or call</h3>
+            <p>Send your dates and the kind of car you want to (747)&nbsp;588‑2587. Texting is the easiest way to reach us.</p>
+          </li>
+          <li class="step">
+            <span class="step__n">02</span>
+            <h3>Bring your license and card</h3>
+            <p>Show a valid driver’s license and a credit or debit card, then sign the rental contract. No deposit is taken.</p>
+          </li>
+          <li class="step">
+            <span class="step__n">03</span>
+            <h3>Pick up or get it delivered</h3>
+            <p>Collect the car on Ranchito Ave in Van&nbsp;Nuys, or ask us to bring it to you.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- TERMS -->
+    <section class="section" id="terms" aria-labelledby="terms-title">
+      <div class="wrap">
+        <div class="head-row">
+          <p class="kicker">03 — Rental terms</p>
+          <h2 id="terms-title">The fine print, <em>in plain words.</em></h2>
+        </div>
+        <div class="terms">
+          <div class="terms__col">
+            <h3>To rent, you need</h3>
+            <ul class="checks">
+              <li>To be 21 or older</li>
+              <li>A valid driver’s license</li>
+              <li>A credit card or debit card</li>
+              <li>To sign the rental contract</li>
+            </ul>
+          </div>
+          <div class="terms__col">
+            <h3>Good to know</h3>
+            <dl class="rules">
+              <div><dt>Deposit</dt><dd>None.</dd></div>
+              <div><dt>Rates</dt><dd>By the day or by the week. Text us for the current rate on the car you want.</dd></div>
+              <div><dt>Fuel</dt><dd>Bring it back with the same fuel level you got it with, or it’s <span class="num">$8</span> per gallon to top up.</dd></div>
+              <div><dt>Late returns</dt><dd>Extra fees apply, so text us early if your plans change.</dd></div>
+            </dl>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- STATEMENT -->
+    <section class="section section--ink" aria-labelledby="about-title">
+      <div class="wrap statement statement--solo">
+        <div class="statement__text">
+          <p class="kicker kicker--light">04 — About us</p>
+          <h2 id="about-title">New in Van&nbsp;Nuys. <em>Fair prices, good cars, real service.</em></h2>
+          <p class="body-lg"><span translate="no">Tatevik Enterprises</span> is a local car rental just getting started on Ranchito Avenue. Renting a car should be simple: a clear price, a car you’re happy to drive, and a straight answer when you text.</p>
+          <a class="btn btn--light" href="#visit">Find Us in Van Nuys</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- VISIT + FORM -->
+    <section class="section" id="visit" aria-labelledby="visit-title">
+      <div class="wrap visit">
+        <div class="visit__info">
+          <p class="kicker">05 — Visit</p>
+          <h2 id="visit-title">Come by, text, <em>or call.</em></h2>
+          <address class="addr">
+            <span class="addr__street">7317 Ranchito Ave</span>
+            <span>Van Nuys, CA 91405</span>
+          </address>
+          <dl class="contact">
+            <div><dt>Hours</dt><dd>Monday to Sunday<br>9&nbsp;AM – 8&nbsp;PM</dd></div>
+            <div><dt>Text or call</dt><dd><a href="sms:+17475882587">(747)&nbsp;588‑2587</a><span class="contact__note">Texting is preferred</span></dd></div>
+            <div><dt>Email</dt><dd><a href="mailto:auto@tatevikenterprises.com" translate="no">auto@tatevikenterprises.com</a></dd></div>
+          </dl>
+          <a class="link-arrow" href="https://www.google.com/maps/search/?api=1&amp;query=7317+Ranchito+Ave+Van+Nuys+CA+91405" target="_blank" rel="noopener">Get Directions <span aria-hidden="true">→</span></a>
+        </div>
+
+        <form class="form" id="request-form" novalidate aria-labelledby="form-title">
+          <h3 id="form-title">Request a car</h3>
+          <p class="form__intro">Send your dates and times and we’ll text you back to confirm.</p>
+          <div class="field">
+            <label for="f-name">Your name</label>
+            <input id="f-name" name="name" type="text" autocomplete="name" placeholder="First and last name…" required aria-describedby="e-name">
+            <p class="field__err" id="e-name"></p>
+          </div>
+          <div class="field">
+            <label for="f-phone">Phone</label>
+            <input id="f-phone" name="phone" type="tel" inputmode="tel" autocomplete="tel" placeholder="(818) 555‑0100…" required aria-describedby="e-phone">
+            <p class="field__err" id="e-phone"></p>
+          </div>
+          <div class="field-row">
+            <div class="field">
+              <label for="f-from">Pickup date</label>
+              <input id="f-from" name="pickup" type="date" autocomplete="off" required aria-describedby="e-from">
+              <p class="field__err" id="e-from"></p>
+            </div>
+            <div class="field">
+              <label for="f-to">Return date</label>
+              <input id="f-to" name="return" type="date" autocomplete="off" required aria-describedby="e-to">
+              <p class="field__err" id="e-to"></p>
+            </div>
+          </div>
+          <div class="field-row">
+            <div class="field">
+              <label for="f-from-time">Pickup time</label>
+              <input id="f-from-time" name="pickup_time" type="time" min="09:00" max="20:00" step="900" autocomplete="off" required aria-describedby="e-from-time">
+              <p class="field__err" id="e-from-time"></p>
+            </div>
+            <div class="field">
+              <label for="f-to-time">Return time</label>
+              <input id="f-to-time" name="return_time" type="time" min="09:00" max="20:00" step="900" autocomplete="off" required aria-describedby="e-to-time">
+              <p class="field__err" id="e-to-time"></p>
+            </div>
+          </div>
+          <fieldset class="field choice">
+            <legend>How do you want the car?</legend>
+            <label class="choice__opt"><input type="radio" name="handoff" value="Pickup" checked> <span>I’ll pick it up</span></label>
+            <label class="choice__opt"><input type="radio" name="handoff" value="Delivery"> <span>Deliver it to me</span></label>
+          </fieldset>
+          <div class="field">
+            <label for="f-car">Kind of car <span class="opt">(optional)</span></label>
+            <input id="f-car" name="car" type="text" autocomplete="off" placeholder="e.g. a sedan for 5 people…">
+          </div>
+          <button class="btn btn--primary btn--block" type="submit">Send Request</button>
+          <p class="form__status" id="form-status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+
+    <!-- CLOSE -->
+    <section class="close" aria-labelledby="close-title">
+      <div class="wrap close__row">
+        <h2 id="close-title">Need a car? <em>Text us.</em></h2>
+        <a class="btn btn--primary btn--lg" href="sms:+17475882587">Text (747)&nbsp;588‑2587</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap footer__row">
+      <div>
+        <p class="wordmark wordmark--foot"><span class="wordmark__main" translate="no">Tatevik</span><span class="wordmark__sub" translate="no">Enterprises</span></p>
+        <p class="footer__muted">Car rentals in Van Nuys, CA</p>
+      </div>
+      <div class="footer__cols">
+        <p>7317 Ranchito Ave<br>Van Nuys, CA 91405</p>
+        <p>Mon–Sun, 9&nbsp;AM – 8&nbsp;PM<br><a href="tel:+17475882587">(747)&nbsp;588‑2587</a></p>
+        <p><a href="mailto:auto@tatevikenterprises.com" translate="no">auto@tatevikenterprises.com</a></p>
+      </div>
+    </div>
+    <div class="wrap footer__base">
+      <p>© 2026 Tatevik Enterprises</p>
+      <p><a href="#main">Back to Top ↑</a></p>
+    </div>
+  </footer>
+
+  <!-- Mobile action bar -->
+  <div class="actionbar">
+    <a class="btn btn--primary" href="sms:+17475882587">Text Us</a>
+    <a class="btn btn--ghost" href="tel:+17475882587">Call</a>
+  </div>
+
+  <!-- Car artwork, cloned into each [data-car] slot by main.js -->
+  <template id="car-tpl">
+    <svg class="car" viewBox="0 0 620 214" aria-hidden="true" focusable="false">
+      <defs>
+        <linearGradient id="carBody" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0" stop-color="#4a505a"/>
+          <stop offset=".28" stop-color="#1d2026"/>
+          <stop offset=".7" stop-color="#0e1013"/>
+          <stop offset="1" stop-color="#050607"/>
+        </linearGradient>
+        <linearGradient id="carGlass" x1="0" y1="0" x2="1" y2="1">
+          <stop offset="0" stop-color="#3a4556"/>
+          <stop offset=".45" stop-color="#121821"/>
+          <stop offset=".8" stop-color="#0a0d12"/>
+          <stop offset="1" stop-color="#26303d"/>
+        </linearGradient>
+        <linearGradient id="carRim" x1="0" y1="0" x2="1" y2="0">
+          <stop offset="0" stop-color="#fff" stop-opacity="0"/>
+          <stop offset=".35" stop-color="#ffe3c8" stop-opacity=".75"/>
+          <stop offset=".75" stop-color="#fff" stop-opacity=".25"/>
+          <stop offset="1" stop-color="#fff" stop-opacity="0"/>
+        </linearGradient>
+        <radialGradient id="carShadow">
+          <stop offset="0" stop-color="#000" stop-opacity=".85"/>
+          <stop offset="1" stop-color="#000" stop-opacity="0"/>
+        </radialGradient>
+        <radialGradient id="rimFace">
+          <stop offset="0" stop-color="#5c636d"/>
+          <stop offset=".7" stop-color="#262a31"/>
+          <stop offset="1" stop-color="#14171b"/>
+        </radialGradient>
+        <radialGradient id="lampGlow">
+          <stop offset="0" stop-color="#fff6e0" stop-opacity=".95"/>
+          <stop offset=".4" stop-color="#ffd39a" stop-opacity=".35"/>
+          <stop offset="1" stop-color="#ff9a4a" stop-opacity="0"/>
+        </radialGradient>
+        <clipPath id="carClip"><path d="M30 148 C28 132 34 118 52 112 L150 100 C190 74 230 58 290 54 C340 51 380 54 410 66 C440 80 462 92 480 98 L560 110 C584 114 596 124 596 138 L594 150 C590 156 584 158 576 158 L514 158 A44 44 0 0 0 426 158 L184 158 A44 44 0 0 0 96 158 L48 158 C38 158 31 154 30 148 Z"/></clipPath>
+        <linearGradient id="sheenGrad" x1="0" y1="0" x2="1" y2="0">
+          <stop offset="0" stop-color="#fff" stop-opacity="0"/>
+          <stop offset=".5" stop-color="#fff" stop-opacity=".32"/>
+          <stop offset="1" stop-color="#fff" stop-opacity="0"/>
+        </linearGradient>
+        <radialGradient id="tailGlow">
+          <stop offset="0" stop-color="#ff3b2f" stop-opacity=".8"/>
+          <stop offset="1" stop-color="#ff3b2f" stop-opacity="0"/>
+        </radialGradient>
+      </defs>
+      <ellipse cx="312" cy="200" rx="290" ry="10" fill="url(#carShadow)"/>
+      <g class="car__shell">
+        <path d="M30 148 C28 132 34 118 52 112 L150 100 C190 74 230 58 290 54 C340 51 380 54 410 66 C440 80 462 92 480 98 L560 110 C584 114 596 124 596 138 L594 150 C590 156 584 158 576 158 L514 158 A44 44 0 0 0 426 158 L184 158 A44 44 0 0 0 96 158 L48 158 C38 158 31 154 30 148 Z" fill="url(#carBody)"/>
+        <path d="M178 100 C214 78 250 64 296 61 C336 59 372 62 398 72 C420 82 440 92 456 101 Z" fill="url(#carGlass)"/>
+        <rect x="322" y="58" width="7" height="44" fill="#14171b"/>
+        <g clip-path="url(#carClip)"><rect class="car__sheen" x="-40" y="30" width="90" height="150" fill="url(#sheenGrad)" transform="translate(-120 0) skewX(-18)"/></g>
+        <path d="M206 92 C236 76 262 68 292 66" stroke="rgba(255,255,255,.22)" stroke-width="2" fill="none" stroke-linecap="round"/>
+        <path d="M150 100 C190 74 230 58 290 54 C340 51 380 54 410 66 C440 80 462 92 480 98 L560 110" stroke="url(#carRim)" stroke-width="2.2" fill="none"/>
+        <path d="M58 121 C220 113 420 114 584 127" stroke="rgba(255,255,255,.16)" stroke-width="1.4" fill="none"/>
+        <path d="M200 104 L198 150 M330 104 L332 150 M452 104 C456 120 456 136 450 150" stroke="rgba(0,0,0,.55)" stroke-width="1.4" fill="none"/>
+        <rect x="282" y="116" width="18" height="3" rx="1.5" fill="rgba(255,255,255,.28)"/>
+        <rect x="408" y="116" width="18" height="3" rx="1.5" fill="rgba(255,255,255,.28)"/>
+        <ellipse class="car__lampglow" cx="590" cy="124" rx="46" ry="22" fill="url(#lampGlow)"/>
+        <path d="M560 115 L591 121 L589 128 L563 124 Z" fill="#fff8ea"/>
+        <ellipse cx="34" cy="125" rx="26" ry="14" fill="url(#tailGlow)"/>
+        <path d="M32 120 L52 116 L52 124 L33 128 Z" fill="#ff3b2f"/>
+        <path d="M60 150 L170 150" stroke="rgba(255,255,255,.06)" stroke-width="3"/>
+      </g>
+      <g transform="translate(140 162)">
+        <circle r="39" fill="#08090b"/>
+        <g class="wheel__spin">
+          <circle r="27" fill="url(#rimFace)"/>
+          <g fill="#c9ced6">
+            <path d="M-3.6 -25 L3.6 -25 L2 -6 L-2 -6 Z"/>
+            <path d="M-3.6 -25 L3.6 -25 L2 -6 L-2 -6 Z" transform="rotate(72)"/>
+            <path d="M-3.6 -25 L3.6 -25 L2 -6 L-2 -6 Z" transform="rotate(144)"/>
+            <path d="M-3.6 -25 L3.6 -25 L2 -6 L-2 -6 Z" transform="rotate(216)"/>
+            <path d="M-3.6 -25 L3.6 -25 L2 -6 L-2 -6 Z" transform="rotate(288)"/>
+          </g>
+          <circle r="27" fill="rgba(210,215,222,.12)"/>
+          <circle class="wheel__blur" r="26" fill="#9aa1ab" opacity="0"/>
+          <circle r="5" fill="#2a2e35" stroke="#9aa1aa"/>
+        </g>
+        <path d="M-20 -15 A25 25 0 0 1 -8 -24" stroke="#ff4d17" stroke-width="5" stroke-linecap="round" fill="none"/>
+      </g>
+      <g transform="translate(470 162)">
+        <circle r="39" fill="#08090b"/>
+        <g class="wheel__spin">
+          <circle r="27" fill="url(#rimFace)"/>
+          <g fill="#c9ced6">
+            <path d="M-3.6 -25 L3.6 -25 L2 -6 L-2 -6 Z"/>
+            <path d="M-3.6 -25 L3.6 -25 L2 -6 L-2 -6 Z" transform="rotate(72)"/>
+            <path d="M-3.6 -25 L3.6 -25 L2 -6 L-2 -6 Z" transform="rotate(144)"/>
+            <path d="M-3.6 -25 L3.6 -25 L2 -6 L-2 -6 Z" transform="rotate(216)"/>
+            <path d="M-3.6 -25 L3.6 -25 L2 -6 L-2 -6 Z" transform="rotate(288)"/>
+          </g>
+          <circle r="27" fill="rgba(210,215,222,.12)"/>
+          <circle class="wheel__blur" r="26" fill="#9aa1ab" opacity="0"/>
+          <circle r="5" fill="#2a2e35" stroke="#9aa1aa"/>
+        </g>
+        <path d="M-20 -15 A25 25 0 0 1 -8 -24" stroke="#ff4d17" stroke-width="5" stroke-linecap="round" fill="none"/>
+      </g>
+    </svg>
+  </template>
+
+  <script src="main.js" defer></script>
+</body>
+</html>
